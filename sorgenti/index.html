@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it" data-app="etichette">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2b2926">
+<title>Etichette</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="tb" id="bMenu" aria-label="Modelli">☰</button>
+  <button class="nome" id="bNome" title="Rinomina il modello"><span id="nomeMod">Nuova etichetta</span></button>
+  <button class="usb" id="bUsb"><span class="pal" id="usbPal"></span><span id="usbTxt">Stampante</span></button>
+</header>
+
+<main id="vEditor" class="vista">
+  <div class="tela" id="telaBox">
+    <canvas id="tela" aria-label="Anteprima etichetta"></canvas>
+  </div>
+  <div class="agg" id="barAgg">
+    <button data-add="testo"><b>T</b><span>Testo</span></button>
+    <button data-add="barre"><b>▮▯▮</b><span>Codice</span></button>
+    <button data-add="qr"><b>▦</b><span>QR</span></button>
+    <button data-add="img"><b>◩</b><span>Foto</span></button>
+    <button data-add="box"><b>▢</b><span>Riquadro</span></button>
+    <button data-add="linea"><b>—</b><span>Linea</span></button>
+  </div>
+  <section class="prop" id="prop"></section>
+</main>
+
+<section id="vModelli" class="vista foglio" hidden></section>
+<section id="vLotto" class="vista foglio" hidden></section>
+<section id="vStampante" class="vista foglio" hidden></section>
+
+<footer class="piede" id="piede">
+  <button id="bAnnulla" class="sec" title="Annulla">↶</button>
+  <button id="bLotto" class="sec">Lotto</button>
+  <div class="cp"><button id="cpMeno" aria-label="Una copia in meno">−</button><input id="copie" inputmode="numeric" value="1" aria-label="Copie"><button id="cpPiu" aria-label="Una copia in più">+</button></div>
+  <button id="bStampa" class="pr">Stampa</button>
+</footer>
+
+<input type="file" id="fileImg" accept="image/*" hidden>
+<input type="file" id="fileImport" accept=".json,application/json" hidden>
+<div id="dlg" class="dlg" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script>
+/*__QR__*/
+</script>
+<script>
+/*__APP__*/
+</script>
+</body>
+</html>
